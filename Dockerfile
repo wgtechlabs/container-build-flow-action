@@ -1,7 +1,7 @@
 # Test Dockerfile for Container Build Flow Action
 # This is a minimal image used to validate the action's functionality
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Add metadata
 LABEL maintainer="WG Technology Labs <hello@wgtechlabs.com>"
